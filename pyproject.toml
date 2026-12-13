@@ -53,6 +53,9 @@ zip-safe = false
 [tool.setuptools.dynamic]
 readme = { file = ["README.rst", "CHANGES.rst"] }
 
+[tool.setuptools.packages.find]
+where = ["src"]
+
 [tool.black]
 target-version = ["py310"]
 
