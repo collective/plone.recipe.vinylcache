@@ -1,12 +1,7 @@
 # -*- coding: utf-8 -*-
-from setuptools import find_packages
+# Everything lives in pyproject.toml; this shim is kept because
+# zc.buildout < 5 can only develop a project that has a setup.py.
 from setuptools import setup
 
 
-# packages/package_dir/namespace_packages are not expressible via
-# pyproject.toml's [project] table; everything else lives there.
-setup(
-    packages=find_packages("src", exclude=["ez_setup"]),
-    package_dir={"": "src"},
-    namespace_packages=["plone", "plone.recipe"],
-)
+setup()
