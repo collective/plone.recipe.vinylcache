@@ -1,10 +1,12 @@
 Changelog
 =========
 
-9.1.0.1 (unreleased)
+9.1.1.0 (unreleased)
 --------------------
 
-- Nothing changed yet.
+- Update the default download URL to Vinyl Cache 9.1.1
+  (`release notes <https://code.vinyl-cache.org/vinyl-cache/vinyl-cache/releases/tag/vinyl-cache-9.1.1>`_).
+  [github-actions]
 
 
 9.1.0.0 (2026-10-27)

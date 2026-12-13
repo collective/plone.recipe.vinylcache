@@ -16,7 +16,7 @@ import zc.buildout
 # renamed: it installs `vinyld`, `vinyladm`, `vinyllog`, ... instead of
 # `varnishd`, `varnishadm`, `varnishlog`, ... (BuildRecipe adds symlinks
 # with the old names for backwards compatibility).
-DOWNLOAD_URL = "https://vinyl-cache.org/downloads/vinyl-cache-9.1.0.tgz"
+DOWNLOAD_URL = "https://vinyl-cache.org/downloads/vinyl-cache-9.1.1.tgz"
 # varnish-modules (vmods like header/xkey) dropped support for Varnish 6.0
 # LTS as of the releases targeting 7.0+; this tag targets the 9.1 line.
 # The project itself is still hosted/named "varnish-modules" (not renamed).
